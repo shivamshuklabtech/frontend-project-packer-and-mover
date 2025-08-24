@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root{
+  --accent1: #6C5CE7;
+  --accent2: #00B894;
+  --glass: rgba(255,255,255,0.6);
+  --card-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+*{ box-sizing: border-box; font-family: Inter, Roboto, Arial; }
+
+.app-bg{
+  min-height:100vh;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfbff 40%, #f5f7ff 100%);
+  display:flex; flex-direction:column; align-items:center;
+  padding-bottom:60px;
+}
+
+.header-hero{
+  width:100%; max-width:1100px; margin-top:36px;
+  display:flex; gap:20px; align-items:center;
+  padding:28px; border-radius:20px;
+  background: linear-gradient(135deg, rgba(108,92,231,0.12), rgba(0,184,148,0.06));
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(255,255,255,0.6);
+}
+
+.brand {
+  width:84px; height:84px; display:flex; align-items:center; justify-content:center;
+  border-radius:18px; background: linear-gradient(135deg, var(--accent1), var(--accent2));
+  color:white; font-weight:700; font-size:20px;
+  box-shadow: 0 8px 20px rgba(108,92,231,0.18);
+}
+
+.hero-text h1{ margin:0; font-size:28px; }
+.hero-text p{ margin:8px 0 0 0; color:#333; }
+
+.navbar{
+  width:100%; max-width:1100px; margin-top:18px; display:flex; justify-content:space-between; align-items:center;
+  padding:8px 18px; border-radius:16px; background: rgba(255,255,255,0.7);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.nav-links a{ margin-left:14px; text-decoration:none; color:#222; font-weight:600; }
+
+.container{ width:100%; max-width:1100px; margin-top:20px; }
+
+.services-grid{ display:grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:18px; }
+.service-card{
+  padding:18px; border-radius:16px; background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));
+  box-shadow: var(--card-shadow); border:1px solid rgba(255,255,255,0.6);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.service-card:hover{ transform: translateY(-6px); box-shadow: 0 18px 40px rgba(0,0,0,0.12); }
+
+.service-title{ font-weight:700; color:var(--accent1); }
+.service-desc{ margin-top:8px; color:#444; font-size:14px; }
+
+.queries-form{ padding:18px; border-radius:14px; margin-top:18px; background: linear-gradient(180deg,#ffffff,#fbfbff); box-shadow:var(--card-shadow); }
+.query-item{ padding:12px; border-radius:10px; margin-top:10px; background: rgba(246,248,255,0.8); border:1px solid rgba(108,92,231,0.06); }
+
+.footer{ margin-top:30px; color:#666; font-size:13px; }
